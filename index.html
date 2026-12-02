@@ -233,7 +233,7 @@
 
   <div class="footer">
     <button id="lay-btn" type="button">按 空格键 或 点这里下蛋！</button>
-    <div class="hint">母鸡在草地上走动，鸡蛋会从母鸡尾部生出来，每 5 个蛋孵化一群小鸡！</div>
+    <div class="hint">母鸡在草地上走动，鸡蛋会从母鸡尾部生出来，每 15 个蛋孵化一群小鸡！</div>
   </div>
 
 <script>
@@ -452,7 +452,7 @@
     eggCountEl.textContent = totalEggs;
     unhatchedEggs.push({ el: egg, x, y });
 
-    if (unhatchedEggs.length >= 5) {
+    if (unhatchedEggs.length >= 15) {
       const batch = [...unhatchedEggs];
       unhatchedEggs = [];
       batch.forEach(item => item.el.classList.add('shaking'));
